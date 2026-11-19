@@ -1,0 +1,22 @@
+{
+  "submission_id": "99999902",
+  "timestamp": "2026-11-19T08:21:07.904511",
+  "user_email": "test-coal@example.com",
+  "form_id": "dock2gdansk-main",
+  "schema_version": "1.1.0",
+  "form_data": {
+    "company": "TEST Ningbo Energy Imports Ltd.",
+    "email": "test-coal@example.com",
+    "phone_prefix": "+86",
+    "custom_phone_prefix": "",
+    "phone": "13898765432",
+    "cargo_type": "hard_coal",
+    "inquiry_content": "TEST - hard coal, 2 x 50,000 t, CIF Ningbo.",
+    "privacy_consent": true,
+    "terms_consent": true,
+    "cross_border_consent": true,
+    "referral_source": "clif_2025"
+  },
+  "cargo_type_name": "Others",
+  "cargo_type_selected": "Hard coal"
+}

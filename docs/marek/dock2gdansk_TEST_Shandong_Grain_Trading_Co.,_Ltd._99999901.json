@@ -1,0 +1,21 @@
+{
+  "submission_id": "99999901",
+  "timestamp": "2026-11-19T08:15:42.318204",
+  "user_email": "test-wheat@example.com",
+  "form_id": "dock2gdansk-main",
+  "schema_version": "1.1.0",
+  "form_data": {
+    "company": "TEST Shandong Grain Trading Co., Ltd.",
+    "email": "test-wheat@example.com",
+    "phone_prefix": "+86",
+    "custom_phone_prefix": "",
+    "phone": "13712345678",
+    "cargo_type": "wheat",
+    "inquiry_content": "TEST - 25,000 t wheat, Gdańsk to Qingdao, Q1 2027.",
+    "privacy_consent": true,
+    "terms_consent": true,
+    "cross_border_consent": true,
+    "referral_source": "china_representative"
+  },
+  "cargo_type_name": "Wheat"
+}

@@ -1,0 +1,64 @@
+form_data.cargo_type,cargo_type_name,cargo_type_selected
+containers,Containers,
+project_cargo,Project cargo,
+automotive,Automotive,
+loose_logs,Loose logs,
+coke,Coke,
+aggregates,Aggregates,
+oats,Oats,
+bulk_bentonite,Others,Bulk bentonite
+faba_beans,Faba beans,
+cement,Cement,
+phosphates,Phosphates,
+barley,Barley,
+petroleum_coke,Others,Petroleum coke
+corn,Corn,
+molasses,Molasses,
+urea,Urea,
+npk_fertilizers,Others,NPK fertilizers
+wheat,Wheat,
+iron_ore,Iron ore,
+rapeseed,Rapeseed,
+can_fertilizer,CAN fertilizer,
+bulk_sulphates,Others,Bulk sulphates
+feldspar,Feldspar,
+soda_ash,Others,Soda ash
+potash,Potash,
+oilseed_meals,Oilseed meals,
+wire_rod,Wire rod,
+hard_coal,Others,Hard coal
+miscellaneous_steel_products,Others,Miscellaneous steel products
+scrap,Scrap,
+rye,Rye,
+sugar,Others,Sugar
+lpg,Others,LPG
+paper,Paper,
+container_depot,Others,Container depot
+crude_oil,Others,Crude oil
+slabs,Slabs,
+steel,Steel,
+phosphoric_acid,Others,Phosphoric acid
+sulphuric_acid,Others,Sulphuric acid
+caustic_soda,Others,Caustic soda
+fertilizers,Fertilizers,
+ammonium_nitrate,Ammonium nitrate,
+bentonite,Bentonite,
+steel_sheets,Steel sheets,
+bauxite,Bauxite,
+timber,Timber,
+bananas,Bananas,
+fresh_meat,Fresh meat,
+profiles,Profiles,
+syllables,Others,Syllables
+rails,Rails,
+bess,BESS,
+structures_and_equipment,Others,Structures and equipment
+bitumen,Bitumen,
+sulphur,Sulphur,
+base_oil,Others,Base oil
+fresh_and_frozen_meat,Others,Fresh and frozen meat
+fresh_and_frozen_fish,Others,Fresh and frozen fish
+oilseed_meal,Oilseed meal,
+coal,Coal,
+blooms,Others,Blooms
+others,Others,
