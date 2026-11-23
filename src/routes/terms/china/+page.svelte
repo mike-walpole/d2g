@@ -376,8 +376,8 @@
 			<!-- Section 11 -->
 			<h2>11. Dispute Resolution and Legal Framework / 争议解决与法律框架</h2>
 			<div class="bilingual-section">
-				<p>11.1 Before initiating formal legal proceedings, parties must attempt good faith resolution through our internal dispute mechanism. Submit disputes to <a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a> with detailed descriptions of the issue, relevant supporting documentation, and proposed resolution. We'll facilitate resolution discussions and provide written responses within 30 days.</p>
-				<p class="chinese">11.1 在启动正式法律程序之前，双方必须通过我们的内部争议机制尝试善意解决。请向<a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a>提交争议，并附上问题的详细描述、相关支持文件和拟议解决方案。我们将促进解决讨论并在30天内提供书面回复。</p>
+				<p>11.1 Before initiating formal legal proceedings, parties must attempt good faith resolution through our internal dispute mechanism. Submit disputes to <a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a> with detailed descriptions of the issue, relevant supporting documentation, and proposed resolution. We'll facilitate resolution discussions and provide written responses within 30 days.</p>
+				<p class="chinese">11.1 在启动正式法律程序之前，双方必须通过我们的内部争议机制尝试善意解决。请向<a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a>提交争议，并附上问题的详细描述、相关支持文件和拟议解决方案。我们将促进解决讨论并在30天内提供书面回复。</p>
 			</div>
 
 			<div class="bilingual-section">
@@ -403,19 +403,19 @@
 			<div class="bilingual-section contact-info">
 				<h3>12.3 Contact Information / 联系方式</h3>
 				<ul>
-					<li><strong>General Terms Questions / 一般条款问题：</strong> <a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a></li>
-					<li><strong>Service Support / 服务支持：</strong> <a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a></li>
+					<li><strong>General Terms Questions / 一般条款问题：</strong> <a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a></li>
+					<li><strong>Service Support / 服务支持：</strong> <a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a></li>
 					<li><strong>Privacy and Data Protection / 隐私和数据保护：</strong> <a href="mailto:iod@portgdansk.pl">iod@portgdansk.pl</a></li>
-					<li><strong>Intellectual Property Issues / 知识产权问题：</strong> <a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a></li>
-					<li><strong>Compliance and Regulatory / 合规与监管：</strong> <a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a></li>
+					<li><strong>Intellectual Property Issues / 知识产权问题：</strong> <a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a></li>
+					<li><strong>Compliance and Regulatory / 合规与监管：</strong> <a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a></li>
 				</ul>
 			</div>
 
 			<div class="bilingual-section">
 				<h3>12.4 Regional Contacts / 区域联系方式</h3>
 				<p><strong>Business Address / 商业地址：</strong> Gdansk, Poland / 波兰格但斯克</p>
-				<p>For urgent issues affecting Platform security or user safety, contact <a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a> for immediate assistance.</p>
-				<p class="chinese">如有影响平台安全或用户安全的紧急问题，请联系<a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a>获得即时帮助。</p>
+				<p>For urgent issues affecting Platform security or user safety, contact <a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a> for immediate assistance.</p>
+				<p class="chinese">如有影响平台安全或用户安全的紧急问题，请联系<a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a>获得即时帮助。</p>
 			</div>
 
 			<!-- Back to Home -->

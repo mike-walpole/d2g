@@ -94,7 +94,7 @@
 				services<br />
 				We share relevant business information between potential partners to facilitate connections<br
 				/>
-				You can access, modify, or delete your data by contacting privacy@Dock2gdansk.com<br />
+				You can access, modify, or delete your data by contacting privacy@portgdanskconnect.com<br />
 				We respond to privacy requests within 30 days<br />
 				We comply with applicable privacy laws in your jurisdiction
 			</p>
@@ -108,13 +108,13 @@
 
 			<h3>Contact Us About Privacy:</h3>
 			<p>
-				Email: privacy@dock2gdansk.com<br />
+				Email: privacy@portgdanskconnect.com<br />
 				Address: Gdansk, Poland<br />
-				Data Protection Officer: dpo@Dock2gdansk.com
+				Data Protection Officer: dpo@portgdanskconnect.com
 			</p>
 			<p>
 				For users in China, our local representative can be reached at
-				china-privacy@Dock2gdansk.com. EU users can also contact their local data protection
+				china-privacy@portgdanskconnect.com. EU users can also contact their local data protection
 				authority with concerns.
 			</p>
 
@@ -330,7 +330,7 @@
 			</p>
 			<p>
 				You have the right to withdraw your consent at any time. You can do this sending a request
-				to us at privacy@Dock2gdansk.com to have your account and data deleted.
+				to us at privacy@portgdanskconnect.com to have your account and data deleted.
 			</p>
 
 			<h3>Service Providers Who Help Us Operate</h3>
@@ -443,7 +443,7 @@
 
 			<h3>How to Exercise Your Rights</h3>
 			<p>
-				Email us at privacy@dock2gdansk.com with your request. We'll respond within 30 days (or
+				Email us at privacy@portgdanskconnect.com with your request. We'll respond within 30 days (or
 				sooner as required by local law). Please provide sufficient information to verify your
 				identity and clearly specify what you're requesting. There's no charge for most requests,
 				though we may charge a reasonable fee for excessive or repetitive requests.
@@ -501,25 +501,25 @@
 				of age. We don't knowingly collect information from minors. If we discover we've collected
 				such information, we'll delete it immediately. Meanwhile, if a minor provides us with
 				personal information without the consent of his or her parents or guardians, the parents or
-				guardians should contact dpo@Dock2gdansk.com to delete such personal information
+				guardians should contact dpo@portgdanskconnect.com to delete such personal information
 			</p>
 
 			<h2>Specific Jurisdictional Information</h2>
 			<p>
 				We comply with applicable privacy laws in all jurisdictions where we operate. If you're in a
-				location not specifically mentioned, contact us at privacy@dock2gdansk.com for information
+				location not specifically mentioned, contact us at privacy@portgdanskconnect.com for information
 				about your local privacy rights.
 			</p>
 
 			<h2>Questions or Concerns</h2>
 			<p>
-				For any privacy questions or to exercise your rights, contact privacy@dock2gdansk.com. We're
+				For any privacy questions or to exercise your rights, contact privacy@portgdanskconnect.com. We're
 				committed to addressing your concerns promptly and transparently.
 			</p>
 			<p>
-				Data Protection Officer: dpo@Dock2gdansk.com<br />
-				China Representative: china-privacy@Dock2gdansk.com<br />
-				General Inquiries: info@Dock2gdansk.com
+				Data Protection Officer: dpo@portgdanskconnect.com<br />
+				China Representative: china-privacy@portgdanskconnect.com<br />
+				General Inquiries: info@portgdanskconnect.com
 			</p>
 			<p>
 				If you're not satisfied with our response, you can contact your local data protection

@@ -452,7 +452,7 @@
 					<h3>Appeal and Reinstatement Process</h3>
 					<p>
 						Suspended users may appeal decisions by submitting detailed explanations and corrective
-						measures to appeals@dock2gdansk.com. We'll review appeals within 30 days and provide
+						measures to appeals@portgdanskconnect.com. We'll review appeals within 30 days and provide
 						written responses explaining our decision. Successful appeals may result in account
 						reinstatement with appropriate monitoring or conditions.
 					</p>
@@ -512,7 +512,7 @@
 					<h3>Mandatory Informal Resolution</h3>
 					<p>
 						Before initiating formal legal proceedings, parties must attempt good faith resolution
-						through our internal dispute mechanism. Submit disputes to disputes@dock2gdansk.com with
+						through our internal dispute mechanism. Submit disputes to disputes@portgdanskconnect.com with
 						detailed descriptions of the issue, relevant supporting documentation, and proposed
 						resolution. We'll facilitate resolution discussions and provide written responses within
 						30 days.
@@ -541,26 +541,26 @@
 				<div class="contact-info">
 					<h3>General Contact Information</h3>
 					<ul>
-						<li><strong>General Terms Questions:</strong> legal@dock2gdansk.com</li>
-						<li><strong>Account and Service Support:</strong> support@dock2gdansk.com</li>
-						<li><strong>Privacy and Data Protection:</strong> privacy@dock2gdansk.com</li>
-						<li><strong>Intellectual Property Issues:</strong> ip-violations@dock2gdansk.com</li>
-						<li><strong>Compliance and Regulatory:</strong> compliance@dock2gdansk.com</li>
+						<li><strong>General Terms Questions:</strong> legal@portgdanskconnect.com</li>
+						<li><strong>Account and Service Support:</strong> support@portgdanskconnect.com</li>
+						<li><strong>Privacy and Data Protection:</strong> privacy@portgdanskconnect.com</li>
+						<li><strong>Intellectual Property Issues:</strong> ip-violations@portgdanskconnect.com</li>
+						<li><strong>Compliance and Regulatory:</strong> compliance@portgdanskconnect.com</li>
 					</ul>
 				</div>
 
 				<div class="contact-info">
 					<h3>Regional Contacts</h3>
 					<ul>
-						<li><strong>EU Representative:</strong> eu-representative@dock2gdansk.com</li>
-						<li><strong>China Representative:</strong> china-representative@dock2gdansk.com</li>
+						<li><strong>EU Representative:</strong> eu-representative@portgdanskconnect.com</li>
+						<li><strong>China Representative:</strong> china-representative@portgdanskconnect.com</li>
 						<li><strong>Business Address:</strong> Gdansk, Poland</li>
 					</ul>
 				</div>
 
 				<p>
 					For urgent issues affecting Platform security or user safety, contact
-					emergency@dock2gdansk.com for immediate assistance.
+					emergency@portgdanskconnect.com for immediate assistance.
 				</p>
 			</div>
 

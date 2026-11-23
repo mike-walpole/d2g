@@ -721,12 +721,12 @@
 			<h3>4.3. How to Exercise your Rights / 如何行使您的权利</h3>
 			<div class="bilingual-section">
 				<p>
-					Email us at <a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a> with your request.
+					Email us at <a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a> with your request.
 					We'll respond within 15 days (or sooner as required by local law). Please include enough information
 					to verify your identity and specify exactly what you're requesting.
 				</p>
 				<p class="chinese">
-					请将您的请求发送至<a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a
+					请将您的请求发送至<a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a
 					>邮箱。我们将在15天内回复（或根据当地法律要求及时回复）。请提供足够的信息以核实您的身份，并明确说明您具体需要什么。
 				</p>
 			</div>
@@ -904,12 +904,12 @@
 					don't knowingly collect information from minors. If we discover we've collected such
 					information, we'll delete it immediately. Meanwhile, if a minor provides us with personal
 					information without the consent of his or her parents or guardians, the parents or
-					guardians should contact <a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a> to
+					guardians should contact <a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a> to
 					delete such personal information.
 				</p>
 				<p class="chinese">
 					我们的平台专为商业用途设计，不向18岁以下的任何人开放。我们不会主动收集未成年人的信息。若发现已收集此类信息，我们将立即删除。同时，若未成年人未经其父母或监护人同意提供个人信息，父母或监护人应联系<a
-						href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a
+						href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a
 					>以删除此类个人信息。
 				</p>
 			</div>
@@ -919,19 +919,19 @@
 			<div class="bilingual-section contact-info">
 				<p>
 					For any privacy questions or to exercise your rights, contact <a
-						href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a
+						href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a
 					>. We're committed to addressing your concerns promptly and transparently.
 				</p>
 				<p class="chinese">
-					如有任何隐私问题或需要行使您的权利，请联系<a href="mailto:info@dock2gdansk.com"
-						>info@dock2gdansk.com</a
+					如有任何隐私问题或需要行使您的权利，请联系<a href="mailto:info@portgdanskconnect.com"
+						>info@portgdanskconnect.com</a
 					>。我们承诺及时、透明地解决您的问题。
 				</p>
 				<p>
 					<strong>Data Protection Officer:</strong>
 					<a href="mailto:iod@portgdansk.pl">iod@portgdansk.pl</a><br />
 					<strong>General Inquiries:</strong>
-					<a href="mailto:info@dock2gdansk.com">info@dock2gdansk.com</a>
+					<a href="mailto:info@portgdanskconnect.com">info@portgdanskconnect.com</a>
 				</p>
 				<p>
 					If you're not satisfied with our response, you can contact your local data protection
