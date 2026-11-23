@@ -45,7 +45,7 @@
 					NIP (Taxpayer Identification Number): 583-24-61-866, Registered in District Court
 					Gdansk-Polnoc in Gdansk VII Commercial Division of the National Court Register No. KRS
 					0000040398. Share / paid up capital: PLN 2,109,250 ("we" or "us") through
-					dock2gdansk.dagodigital.com ("Port Gdańsk Connect") exclusively to users located within
+					www.portgdanskconnect.com ("Port Gdańsk Connect") exclusively to users located within
 					the territory of the People's Republic of China. It does not apply to services provided by
 					Port Gdańsk Connect to users outside the territory of the People's Republic of China via
 					any digital platform. For the Privacy Policy applicable to users outside the PRC, please
@@ -55,7 +55,7 @@
 					<strong>请注意：</strong>本政策适用于由Zarząd Morskiego Portu Gdańsk
 					SA地址：波兰格但斯克（Gdańsk）Zamknięta街18号，邮政编码：80-545，税号（NIP）：583-24-61-866，注册于：格但斯克北区地方法院第七商事部国家法院注册处（KRS）编号
 					0000040398注册资本 / 实缴资本：2,109,250
-					波兰兹罗提（PLN）（以下简称"我们"）开发并向中华人民共和国境内用户以网站dock2gdansk.com（以下简称"Port
+					波兰兹罗提（PLN）（以下简称"我们"）开发并向中华人民共和国境内用户以网站www.portgdanskconnect.com（以下简称"Port
 					Gdańsk Connect"）形态提供的各项服务。本政策不适用于Port Gdańsk
 					Connect向中华人民共和国境内以外的用户以网站形态提供的各项产服务。中华人民共和国境内以外的用户的隐私政策请<a
 						href="/privacy?region=global">点此查看</a

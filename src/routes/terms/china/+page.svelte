@@ -37,16 +37,16 @@
 
 			<!-- Attention Notice -->
 			<div class="bilingual-section attention-box">
-				<p><strong>Attention:</strong> These Terms of Use govern the services provided by Zarząd Morskiego Portu Gdańsk SA through dock2gdansk.com ("Port Gdańsk Connect") to users located within the territory of the People's Republic of China. For Terms applicable to users outside the PRC, please refer to the <a href="/terms?region=global">general Terms of Use</a>.</p>
-				<p class="chinese"><strong>请注意：</strong>本使用条款适用于Zarząd Morskiego Portu Gdańsk SA通过dock2gdansk.com（"Port Gdańsk Connect"）向中华人民共和国境内用户提供的服务。中华人民共和国境外用户的使用条款请参阅<a href="/terms?region=global">通用使用条款</a>。</p>
+				<p><strong>Attention:</strong> These Terms of Use govern the services provided by Zarząd Morskiego Portu Gdańsk SA through www.portgdanskconnect.com ("Port Gdańsk Connect") to users located within the territory of the People's Republic of China. For Terms applicable to users outside the PRC, please refer to the <a href="/terms?region=global">general Terms of Use</a>.</p>
+				<p class="chinese"><strong>请注意：</strong>本使用条款适用于Zarząd Morskiego Portu Gdańsk SA通过www.portgdanskconnect.com（"Port Gdańsk Connect"）向中华人民共和国境内用户提供的服务。中华人民共和国境外用户的使用条款请参阅<a href="/terms?region=global">通用使用条款</a>。</p>
 			</div>
 
 			<!-- Quick Summary -->
 			<div class="bilingual-section highlight-box">
 				<h2>Quick Summary - What These Terms Mean</h2>
 				<h2 class="chinese-heading">简要概述 - 本条款的含义</h2>
-				<p>These terms govern your use of our B2B supplier matching platform (https://dock2gdansk.com). By using our service, you agree to provide accurate business information, use the platform for legitimate business purposes only, and respect other users' intellectual property. We facilitate connections between businesses but don't guarantee results or verify all information. You're responsible for your own business decisions and relationships. We may suspend access to the database for violations of these terms or involvement in fraudulent activity.</p>
-				<p class="chinese">本条款规范您对我们B2B供应商匹配平台（https://dock2gdansk.com）的使用。使用我们的服务即表示您同意提供准确的商业信息，仅将平台用于合法商业目的，并尊重其他用户的知识产权。我们促进企业之间的联系，但不保证结果或验证所有信息。您需对自己的商业决策和关系负责。如违反本条款或涉及欺诈活动，我们可能会暂停您对数据库的访问权限。</p>
+				<p>These terms govern your use of our B2B supplier matching platform (https://www.portgdanskconnect.com). By using our service, you agree to provide accurate business information, use the platform for legitimate business purposes only, and respect other users' intellectual property. We facilitate connections between businesses but don't guarantee results or verify all information. You're responsible for your own business decisions and relationships. We may suspend access to the database for violations of these terms or involvement in fraudulent activity.</p>
+				<p class="chinese">本条款规范您对我们B2B供应商匹配平台（https://www.portgdanskconnect.com）的使用。使用我们的服务即表示您同意提供准确的商业信息，仅将平台用于合法商业目的，并尊重其他用户的知识产权。我们促进企业之间的联系，但不保证结果或验证所有信息。您需对自己的商业决策和关系负责。如违反本条款或涉及欺诈活动，我们可能会暂停您对数据库的访问权限。</p>
 			</div>
 
 			<!-- Key Points -->
