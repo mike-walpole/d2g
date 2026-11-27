@@ -35,6 +35,48 @@ def build_admin_email(recipient: str, subject: str, body: str, attachment_name: 
     msg.attach(part)
     return msg.as_bytes()
 
+def build_export_json(submission_id: str, timestamp: str, user_email: str, form_id: str,
+                      schema_version: str, form_data: Dict[str, Any], cargo_type_name: str,
+                      cargo_type_selected: Any) -> Dict[str, Any]:
+    """JSON attached to the admin email and ingested by the client's database.
+    Cargo types without a match in the client's database (mapsTo == "others") are exported
+    with form_data.cargo_type = "others", so every coded value is on the client's list;
+    the visitor's actual pick stays in cargo_type_selected. The DynamoDB record keeps the raw id."""
+    export_form_data = dict(form_data)
+    if cargo_type_selected:
+        export_form_data['cargo_type'] = 'others'
+    json_data = {
+        'submission_id': submission_id,
+        'timestamp': timestamp,
+        'user_email': user_email,
+        'form_id': form_id,
+        'schema_version': schema_version,
+        'form_data': export_form_data,
+        'cargo_type_name': cargo_type_name
+    }
+    if cargo_type_selected:
+        json_data['cargo_type_selected'] = cargo_type_selected
+    return json_data
+
+
+def resolve_cargo(cargo_id: str, cargo_types: list) -> Tuple[str, Any]:
+    """(cargo_type_name, cargo_type_selected). Unmatched types (mapsTo == "others") -> ("Others", English name)."""
+    for cargo in cargo_types:
+        if cargo['id'] == cargo_id:
+            if isinstance(cargo['name'], dict):
+                name = cargo['name'].get('en', cargo['name'].get('zh', 'Unknown Cargo'))
+            else:
+                name = cargo['name']
+            if cargo.get('mapsTo') == 'others':
+                return 'Others', name
+            return name, None
+    return 'Unknown Cargo', None
+
+
+def export_attachment_name(company_name: str, submission_id: str) -> str:
+    return f'dock2gdansk_{company_name.replace(" ", "_")}_{submission_id}.json'
+
+
 def get_admin_email_addresses():
     """
     Get email addresses from Analysis Email Recipients configuration
@@ -299,16 +341,7 @@ def handler(event: Dict[str, Any], context: Any) -> Dict[str, Any]:
                 )
                 if 'Item' in cargo_response:
                     cargo_types = cargo_response['Item']['schema']['cargoTypes']
-                    for cargo in cargo_types:
-                        if cargo['id'] == form_data['cargo_type']:
-                            if isinstance(cargo['name'], dict):
-                                cargo_type_name = cargo['name'].get('en', cargo['name'].get('zh', 'Unknown Cargo'))
-                            else:
-                                cargo_type_name = cargo['name']
-                            if cargo.get('mapsTo') == 'others':
-                                cargo_type_selected = cargo_type_name
-                                cargo_type_name = 'Others'
-                            break
+                    cargo_type_name, cargo_type_selected = resolve_cargo(form_data['cargo_type'], cargo_types)
             except Exception as e:
                 print(f"Warning: Could not get cargo type name: {str(e)}")
         
@@ -348,17 +381,10 @@ def handler(event: Dict[str, Any], context: Any) -> Dict[str, Any]:
             subject = f"Dock2Gdansk:{submission_id}@wersja:{schema_version}"
             
             # Create full JSON data with exact schema structure
-            json_data = {
-                'submission_id': submission_id,
-                'timestamp': timestamp,
-                'user_email': processed_form_data.get('email', user_email),
-                'form_id': form_id,
-                'schema_version': schema_version,
-                'form_data': processed_form_data,
-                'cargo_type_name': cargo_type_name
-            }
-            if cargo_type_selected:
-                json_data['cargo_type_selected'] = cargo_type_selected
+            json_data = build_export_json(
+                submission_id, timestamp, processed_form_data.get('email', user_email), form_id,
+                schema_version, processed_form_data, cargo_type_name, cargo_type_selected
+            )
             
             # Create email body with full JSON included
             cargo_line = f"{cargo_type_name} (selected: {cargo_type_selected})" if cargo_type_selected else cargo_type_name
@@ -376,7 +402,7 @@ FULL SUBMISSION DATA (JSON):
 """
             
             json_content = json.dumps(json_data, indent=2, ensure_ascii=False)
-            attachment_name = f'dock2gdansk_{company_name.replace(" ", "_")}_{submission_id}.json'
+            attachment_name = export_attachment_name(company_name, submission_id)
 
             recipients = get_admin_email_addresses()
 

@@ -1,0 +1,21 @@
+{
+  "submission_id": "99999905",
+  "timestamp": "2026-11-27T09:14:13.482113",
+  "user_email": "test-others@example.com",
+  "form_id": "dock2gdansk-main",
+  "schema_version": "1.1.0",
+  "form_data": {
+    "company": "TEST Xiamen General Trading Co., Ltd.",
+    "email": "test-others@example.com",
+    "phone_prefix": "+86",
+    "custom_phone_prefix": "",
+    "phone": "13800000000",
+    "cargo_type": "others",
+    "inquiry_content": "TEST - mixed general cargo, cargo type not on the list.",
+    "privacy_consent": true,
+    "terms_consent": true,
+    "cross_border_consent": true,
+    "referral_source": "clif_2025"
+  },
+  "cargo_type_name": "Others"
+}
