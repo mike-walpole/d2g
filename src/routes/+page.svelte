@@ -578,7 +578,9 @@
 		const name = item.text.toLowerCase();
 		if (name.startsWith(q)) return 0;
 		if (name.split(/[\s/(),+-]+/).some((w) => w.startsWith(q))) return 1;
-		return q.length >= 3 && name.includes(q) ? 2 : 9;
+		// Chinese names have no word breaks and queries are 1-2 characters (肥 -> 化肥, 钾肥)
+		const minContains = /[㐀-鿿]/.test(q) ? 1 : 3;
+		return q.length >= minContains && name.includes(q) ? 2 : 9;
 	}
 	// "Others" always stays available, at the end
 	const cargoMatches = (item, value) => item.id === 'others' || cargoRank(item, value) < 9;
@@ -887,13 +889,19 @@
 															: 'inherit'};"
 													>
 														{#if field.id === 'privacy_consent'}
-															{@html 'I agree to the <a href="/terms" target="_blank" style="color: #0066cc; text-decoration: underline;">Terms of Use</a> and <a href="/privacy" target="_blank" style="color: #0066cc; text-decoration: underline;">Privacy Policy</a>.' +
+															{@html ($currentLanguage === 'zh'
+																? '我同意<a href="/terms" target="_blank" style="color: #0066cc; text-decoration: underline;">使用条款</a>和<a href="/privacy" target="_blank" style="color: #0066cc; text-decoration: underline;">隐私政策</a>。'
+																: 'I agree to the <a href="/terms" target="_blank" style="color: #0066cc; text-decoration: underline;">Terms of Use</a> and <a href="/privacy" target="_blank" style="color: #0066cc; text-decoration: underline;">Privacy Policy</a>.') +
 																(field.required ? ' *' : '')}
 														{:else if field.id === 'terms_consent'}
-															{@html 'I explicitly consent to the sharing of my professional profile and contact information with other users of the platform for business matchmaking.' +
+															{@html ($currentLanguage === 'zh'
+																? '我明确同意将我的职业信息和联系方式分享给平台的其他用户，用于商务对接。'
+																: 'I explicitly consent to the sharing of my professional profile and contact information with other users of the platform for business matchmaking.') +
 																(field.required ? ' *' : '')}
 														{:else if field.id === 'cross_border_consent'}
-															{@html 'I explicitly consent to the sharing of my data with third-party service providers (such as hosting and analytics companies) as described in the Privacy Policy.' +
+															{@html ($currentLanguage === 'zh'
+																? '我明确同意按照隐私政策所述，将我的数据分享给第三方服务提供商（如托管和数据分析服务商）。'
+																: 'I explicitly consent to the sharing of my data with third-party service providers (such as hosting and analytics companies) as described in the Privacy Policy.') +
 																(field.required ? ' *' : '')}
 														{:else}
 															{@html (field.description
