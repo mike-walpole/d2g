@@ -1,0 +1,593 @@
+{
+  "schema": {
+    "cargoTypes": [
+      {
+        "active": true,
+        "id": "containers",
+        "name": {
+          "en": "Containers"
+        },
+        "order": "1"
+      },
+      {
+        "active": true,
+        "id": "project_cargo",
+        "name": {
+          "en": "Project cargo"
+        },
+        "order": "2"
+      },
+      {
+        "active": true,
+        "id": "automotive",
+        "name": {
+          "en": "Automotive"
+        },
+        "order": "3"
+      },
+      {
+        "active": true,
+        "id": "loose_logs",
+        "name": {
+          "en": "Loose logs"
+        },
+        "order": "4"
+      },
+      {
+        "active": true,
+        "id": "coke",
+        "name": {
+          "en": "Coke"
+        },
+        "order": "5"
+      },
+      {
+        "active": true,
+        "id": "aggregates",
+        "name": {
+          "en": "Aggregates"
+        },
+        "order": "6"
+      },
+      {
+        "active": true,
+        "id": "oats",
+        "name": {
+          "en": "Oats"
+        },
+        "order": "7"
+      },
+      {
+        "active": true,
+        "id": "bulk_bentonite",
+        "mapsTo": "others",
+        "name": {
+          "en": "Bulk bentonite"
+        },
+        "order": "8"
+      },
+      {
+        "active": true,
+        "id": "faba_beans",
+        "name": {
+          "en": "Faba beans"
+        },
+        "order": "9"
+      },
+      {
+        "active": true,
+        "id": "cement",
+        "name": {
+          "en": "Cement"
+        },
+        "order": "10"
+      },
+      {
+        "active": true,
+        "id": "phosphates",
+        "name": {
+          "en": "Phosphates"
+        },
+        "order": "11"
+      },
+      {
+        "active": true,
+        "id": "barley",
+        "name": {
+          "en": "Barley"
+        },
+        "order": "12"
+      },
+      {
+        "active": true,
+        "id": "petroleum_coke",
+        "mapsTo": "others",
+        "name": {
+          "en": "Petroleum coke"
+        },
+        "order": "13"
+      },
+      {
+        "active": true,
+        "id": "corn",
+        "name": {
+          "en": "Corn"
+        },
+        "order": "14"
+      },
+      {
+        "active": true,
+        "id": "molasses",
+        "name": {
+          "en": "Molasses"
+        },
+        "order": "15"
+      },
+      {
+        "active": true,
+        "id": "urea",
+        "name": {
+          "en": "Urea"
+        },
+        "order": "16"
+      },
+      {
+        "active": true,
+        "id": "npk_fertilizers",
+        "mapsTo": "others",
+        "name": {
+          "en": "NPK fertilizers"
+        },
+        "order": "17"
+      },
+      {
+        "active": true,
+        "id": "wheat",
+        "name": {
+          "en": "Wheat"
+        },
+        "order": "18"
+      },
+      {
+        "active": true,
+        "id": "iron_ore",
+        "name": {
+          "en": "Iron ore"
+        },
+        "order": "19"
+      },
+      {
+        "active": true,
+        "id": "rapeseed",
+        "name": {
+          "en": "Rapeseed"
+        },
+        "order": "20"
+      },
+      {
+        "active": true,
+        "id": "can_fertilizer",
+        "name": {
+          "en": "CAN fertilizer"
+        },
+        "order": "21"
+      },
+      {
+        "active": true,
+        "id": "bulk_sulphates",
+        "mapsTo": "others",
+        "name": {
+          "en": "Bulk sulphates"
+        },
+        "order": "22"
+      },
+      {
+        "active": true,
+        "id": "feldspar",
+        "name": {
+          "en": "Feldspar"
+        },
+        "order": "23"
+      },
+      {
+        "active": true,
+        "id": "soda_ash",
+        "mapsTo": "others",
+        "name": {
+          "en": "Soda ash"
+        },
+        "order": "24"
+      },
+      {
+        "active": true,
+        "id": "potash",
+        "name": {
+          "en": "Potash"
+        },
+        "order": "25"
+      },
+      {
+        "active": true,
+        "id": "oilseed_meals",
+        "name": {
+          "en": "Oilseed meals"
+        },
+        "order": "26"
+      },
+      {
+        "active": true,
+        "id": "wire_rod",
+        "name": {
+          "en": "Wire rod"
+        },
+        "order": "27"
+      },
+      {
+        "active": true,
+        "id": "hard_coal",
+        "mapsTo": "others",
+        "name": {
+          "en": "Hard coal"
+        },
+        "order": "28"
+      },
+      {
+        "active": true,
+        "id": "miscellaneous_steel_products",
+        "mapsTo": "others",
+        "name": {
+          "en": "Miscellaneous steel products"
+        },
+        "order": "29"
+      },
+      {
+        "active": true,
+        "id": "scrap",
+        "name": {
+          "en": "Scrap"
+        },
+        "order": "30"
+      },
+      {
+        "active": true,
+        "id": "rye",
+        "name": {
+          "en": "Rye"
+        },
+        "order": "31"
+      },
+      {
+        "active": true,
+        "id": "sugar",
+        "mapsTo": "others",
+        "name": {
+          "en": "Sugar"
+        },
+        "order": "32"
+      },
+      {
+        "active": true,
+        "id": "lpg",
+        "mapsTo": "others",
+        "name": {
+          "en": "LPG"
+        },
+        "order": "33"
+      },
+      {
+        "active": true,
+        "id": "paper",
+        "name": {
+          "en": "Paper"
+        },
+        "order": "34"
+      },
+      {
+        "active": true,
+        "id": "container_depot",
+        "mapsTo": "others",
+        "name": {
+          "en": "Container depot"
+        },
+        "order": "35"
+      },
+      {
+        "active": true,
+        "id": "crude_oil",
+        "mapsTo": "others",
+        "name": {
+          "en": "Crude oil"
+        },
+        "order": "36"
+      },
+      {
+        "active": true,
+        "id": "slabs",
+        "name": {
+          "en": "Slabs"
+        },
+        "order": "37"
+      },
+      {
+        "active": true,
+        "id": "steel",
+        "name": {
+          "en": "Steel"
+        },
+        "order": "38"
+      },
+      {
+        "active": true,
+        "id": "phosphoric_acid",
+        "mapsTo": "others",
+        "name": {
+          "en": "Phosphoric acid"
+        },
+        "order": "39"
+      },
+      {
+        "active": true,
+        "id": "sulphuric_acid",
+        "mapsTo": "others",
+        "name": {
+          "en": "Sulphuric acid"
+        },
+        "order": "40"
+      },
+      {
+        "active": true,
+        "id": "caustic_soda",
+        "mapsTo": "others",
+        "name": {
+          "en": "Caustic soda"
+        },
+        "order": "41"
+      },
+      {
+        "active": true,
+        "id": "fertilizers",
+        "name": {
+          "en": "Fertilizers"
+        },
+        "order": "42"
+      },
+      {
+        "active": true,
+        "id": "ammonium_nitrate",
+        "name": {
+          "en": "Ammonium nitrate"
+        },
+        "order": "43"
+      },
+      {
+        "active": true,
+        "id": "bentonite",
+        "name": {
+          "en": "Bentonite"
+        },
+        "order": "44"
+      },
+      {
+        "active": true,
+        "id": "steel_sheets",
+        "name": {
+          "en": "Steel sheets"
+        },
+        "order": "45"
+      },
+      {
+        "active": true,
+        "id": "bauxite",
+        "name": {
+          "en": "Bauxite"
+        },
+        "order": "46"
+      },
+      {
+        "active": true,
+        "id": "timber",
+        "name": {
+          "en": "Timber"
+        },
+        "order": "47"
+      },
+      {
+        "active": true,
+        "id": "bananas",
+        "name": {
+          "en": "Bananas"
+        },
+        "order": "48"
+      },
+      {
+        "active": true,
+        "id": "fresh_meat",
+        "name": {
+          "en": "Fresh meat"
+        },
+        "order": "49"
+      },
+      {
+        "active": true,
+        "id": "profiles",
+        "name": {
+          "en": "Profiles"
+        },
+        "order": "50"
+      },
+      {
+        "active": true,
+        "id": "syllables",
+        "mapsTo": "others",
+        "name": {
+          "en": "Syllables"
+        },
+        "order": "51"
+      },
+      {
+        "active": true,
+        "id": "rails",
+        "name": {
+          "en": "Rails"
+        },
+        "order": "52"
+      },
+      {
+        "active": true,
+        "id": "bess",
+        "name": {
+          "en": "BESS"
+        },
+        "order": "53"
+      },
+      {
+        "active": true,
+        "id": "structures_and_equipment",
+        "mapsTo": "others",
+        "name": {
+          "en": "Structures and equipment"
+        },
+        "order": "54"
+      },
+      {
+        "active": true,
+        "id": "bitumen",
+        "name": {
+          "en": "Bitumen"
+        },
+        "order": "55"
+      },
+      {
+        "active": true,
+        "id": "sulphur",
+        "name": {
+          "en": "Sulphur"
+        },
+        "order": "56"
+      },
+      {
+        "active": true,
+        "id": "base_oil",
+        "mapsTo": "others",
+        "name": {
+          "en": "Base oil"
+        },
+        "order": "57"
+      },
+      {
+        "active": true,
+        "id": "fresh_and_frozen_meat",
+        "mapsTo": "others",
+        "name": {
+          "en": "Fresh and frozen meat"
+        },
+        "order": "58"
+      },
+      {
+        "active": true,
+        "id": "fresh_and_frozen_fish",
+        "mapsTo": "others",
+        "name": {
+          "en": "Fresh and frozen fish"
+        },
+        "order": "59"
+      },
+      {
+        "active": true,
+        "id": "oilseed_meal",
+        "name": {
+          "en": "Oilseed meal"
+        },
+        "order": "60"
+      },
+      {
+        "active": true,
+        "id": "coal",
+        "name": {
+          "en": "Coal"
+        },
+        "order": "61"
+      },
+      {
+        "active": true,
+        "id": "blooms",
+        "mapsTo": "others",
+        "name": {
+          "en": "Blooms"
+        },
+        "order": "62"
+      },
+      {
+        "active": true,
+        "id": "others",
+        "name": {
+          "en": "Others"
+        },
+        "order": "63"
+      },
+      {
+        "active": false,
+        "description": "",
+        "id": "1",
+        "lastUpdated": "2025-09-15T08:28:51.992986",
+        "name": {
+          "en": "Dry Containers",
+          "zh": "干货集装箱"
+        }
+      },
+      {
+        "active": false,
+        "description": "",
+        "id": "2",
+        "lastUpdated": "2025-09-11T11:30:33.056636",
+        "name": {
+          "en": "Reefer Containers",
+          "zh": "冷藏集装箱"
+        }
+      },
+      {
+        "active": false,
+        "id": "tank_containers",
+        "name": {
+          "en": "Tank Containers",
+          "zh": "罐式集装箱"
+        }
+      },
+      {
+        "active": false,
+        "id": "solid_bulk",
+        "name": {
+          "en": "Solid Bulk Cargo",
+          "zh": "固体散货"
+        }
+      },
+      {
+        "active": false,
+        "id": "liquid_bulk",
+        "name": {
+          "en": "Liquid Bulk Cargo",
+          "zh": "液体散货"
+        }
+      },
+      {
+        "active": false,
+        "id": "roro_cargo",
+        "name": {
+          "en": "Ro-Ro Cargo (Roll-on/Roll-off)",
+          "zh": "滚装货物"
+        }
+      },
+      {
+        "active": false,
+        "id": "project_oversized",
+        "name": {
+          "en": "Project / Oversized Cargo",
+          "zh": "项目/超限货物"
+        }
+      }
+    ],
+    "lastUpdated": "2026-11-17T16:11:41.260336+00:00"
+  },
+  "formId": "config",
+  "version": "cargo-types"
+}
