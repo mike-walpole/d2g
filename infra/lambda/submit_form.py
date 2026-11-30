@@ -37,14 +37,13 @@ def build_admin_email(recipient: str, subject: str, body: str, attachment_name: 
 
 def build_export_json(submission_id: str, timestamp: str, user_email: str, form_id: str,
                       schema_version: str, form_data: Dict[str, Any], cargo_type_name: str,
-                      cargo_type_selected: Any) -> Dict[str, Any]:
+                      cargo_type_selected: Any, cargo_export_id: str) -> Dict[str, Any]:
     """JSON attached to the admin email and ingested by the client's database.
-    Cargo types without a match in the client's database (mapsTo == "others") are exported
-    with form_data.cargo_type = "others", so every coded value is on the client's list;
-    the visitor's actual pick stays in cargo_type_selected. The DynamoDB record keeps the raw id."""
+    form_data.cargo_type carries the client's own cargo code (cargo_export_id, see resolve_cargo),
+    so every coded value is on the client's list; for unmatched types it is "others" and the
+    visitor's actual pick stays in cargo_type_selected. The DynamoDB record keeps the raw id."""
     export_form_data = dict(form_data)
-    if cargo_type_selected:
-        export_form_data['cargo_type'] = 'others'
+    export_form_data['cargo_type'] = cargo_export_id
     json_data = {
         'submission_id': submission_id,
         'timestamp': timestamp,
@@ -59,8 +58,11 @@ def build_export_json(submission_id: str, timestamp: str, user_email: str, form_
     return json_data
 
 
-def resolve_cargo(cargo_id: str, cargo_types: list) -> Tuple[str, Any]:
-    """(cargo_type_name, cargo_type_selected). Unmatched types (mapsTo == "others") -> ("Others", English name)."""
+def resolve_cargo(cargo_id: str, cargo_types: list) -> Tuple[str, Any, str]:
+    """(cargo_type_name, cargo_type_selected, cargo_export_id).
+    Unmatched types (mapsTo == "others") -> ("Others", English name, "others").
+    Matched types export their exportId when set (the client's exact code, e.g. "BESS",
+    "CAN_fertilizer", "billets"), otherwise the form id."""
     for cargo in cargo_types:
         if cargo['id'] == cargo_id:
             if isinstance(cargo['name'], dict):
@@ -68,9 +70,9 @@ def resolve_cargo(cargo_id: str, cargo_types: list) -> Tuple[str, Any]:
             else:
                 name = cargo['name']
             if cargo.get('mapsTo') == 'others':
-                return 'Others', name
-            return name, None
-    return 'Unknown Cargo', None
+                return 'Others', name, 'others'
+            return name, None, cargo.get('exportId', cargo_id)
+    return 'Unknown Cargo', None, cargo_id
 
 
 def export_attachment_name(company_name: str, submission_id: str) -> str:
@@ -332,6 +334,7 @@ def handler(event: Dict[str, Any], context: Any) -> Dict[str, Any]:
         # downstream name is "Others"; the visitor's actual pick is kept in cargo_type_selected.
         cargo_type_name = "Unknown Cargo"
         cargo_type_selected = None
+        cargo_export_id = form_data.get('cargo_type')
         if 'cargo_type' in form_data and form_data['cargo_type']:
             try:
                 # Get cargo types from config
@@ -341,7 +344,7 @@ def handler(event: Dict[str, Any], context: Any) -> Dict[str, Any]:
                 )
                 if 'Item' in cargo_response:
                     cargo_types = cargo_response['Item']['schema']['cargoTypes']
-                    cargo_type_name, cargo_type_selected = resolve_cargo(form_data['cargo_type'], cargo_types)
+                    cargo_type_name, cargo_type_selected, cargo_export_id = resolve_cargo(form_data['cargo_type'], cargo_types)
             except Exception as e:
                 print(f"Warning: Could not get cargo type name: {str(e)}")
         
@@ -383,7 +386,7 @@ def handler(event: Dict[str, Any], context: Any) -> Dict[str, Any]:
             # Create full JSON data with exact schema structure
             json_data = build_export_json(
                 submission_id, timestamp, processed_form_data.get('email', user_email), form_id,
-                schema_version, processed_form_data, cargo_type_name, cargo_type_selected
+                schema_version, processed_form_data, cargo_type_name, cargo_type_selected, cargo_export_id
             )
             
             # Create email body with full JSON included
