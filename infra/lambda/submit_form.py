@@ -37,14 +37,20 @@ def build_admin_email(recipient: str, subject: str, body: str, attachment_name: 
 
 def build_export_json(submission_id: str, timestamp: str, user_email: str, form_id: str,
                       schema_version: str, form_data: Dict[str, Any], cargo_type_name: str,
-                      cargo_type_selected: Any, cargo_export_id: str) -> Dict[str, Any]:
-    """JSON attached to the admin email and ingested by the client's database.
-    form_data.cargo_type carries the client's own cargo code (cargo_export_id, see resolve_cargo),
-    so every coded value is on the client's list; for unmatched types it is "others" and the
-    visitor's actual pick stays in cargo_type_selected. The DynamoDB record keeps the raw id."""
-    export_form_data = dict(form_data)
-    export_form_data['cargo_type'] = cargo_export_id
-    json_data = {
+                      cargo_export_id: str) -> Dict[str, Any]:
+    """JSON attached to the admin email and parsed by the client's database import.
+    The client requires exactly the pre-Nov-2026 structure: the same top-level keys, and the same
+    form_data keys in the same order. So imo_cargo stays in form_data although the IMO question was
+    removed (always false now), and no extra keys are added. form_data.cargo_type carries the
+    client's own cargo code (see resolve_cargo). The DynamoDB record keeps the raw id."""
+    export_form_data = {}
+    for key, value in form_data.items():
+        export_form_data[key] = cargo_export_id if key == 'cargo_type' else value
+        if key == 'cargo_type' and 'imo_cargo' not in form_data:
+            export_form_data['imo_cargo'] = False
+    if 'imo_cargo' not in export_form_data:
+        raise ValueError(f"form_data has no cargo_type, cannot place imo_cargo: {list(form_data)}")
+    return {
         'submission_id': submission_id,
         'timestamp': timestamp,
         'user_email': user_email,
@@ -53,9 +59,6 @@ def build_export_json(submission_id: str, timestamp: str, user_email: str, form_
         'form_data': export_form_data,
         'cargo_type_name': cargo_type_name
     }
-    if cargo_type_selected:
-        json_data['cargo_type_selected'] = cargo_type_selected
-    return json_data
 
 
 def resolve_cargo(cargo_id: str, cargo_types: list) -> Tuple[str, Any, str]:
@@ -386,14 +389,14 @@ def handler(event: Dict[str, Any], context: Any) -> Dict[str, Any]:
             # Create full JSON data with exact schema structure
             json_data = build_export_json(
                 submission_id, timestamp, processed_form_data.get('email', user_email), form_id,
-                schema_version, processed_form_data, cargo_type_name, cargo_type_selected, cargo_export_id
+                schema_version, processed_form_data, cargo_type_name, cargo_export_id
             )
             
             # Create email body with full JSON included
-            cargo_line = f"{cargo_type_name} (selected: {cargo_type_selected})" if cargo_type_selected else cargo_type_name
-            email_body = f"""New Port Gdańsk Connect submission received:
+            # Body wording as before Nov 2026 (the client's import expects the old email unchanged)
+            email_body = f"""New Dock2Gdansk submission received:
 
-Cargo Type: {cargo_line}
+Cargo Type: {cargo_type_name}
 Company: {company_name}
 Date: {date_str}
 Submission ID: {submission_id}
